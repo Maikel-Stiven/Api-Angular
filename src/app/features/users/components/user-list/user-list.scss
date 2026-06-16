@@ -1,0 +1,50 @@
+.contenedor {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+
+  h2 {
+    color: #333;
+    margin-bottom: 15px;
+  }
+
+  .textoCarga {
+    color: #555;
+    font-style: italic;
+  }
+
+  .usuariosTabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+
+    thead {
+      tr {
+        background-color: #e0e0e0;
+        text-align: left;
+      }
+    }
+
+    th, td {
+      padding: 8px;
+      border: 1px solid #ccc;
+    }
+
+    tbody {
+      tr {
+        border-bottom: 1px solid #eee;
+
+        &:hover {
+          background-color: #f9f9f9; // Efecto hover simple
+        }
+
+        .nombre-usuario {
+          font-weight: bold;
+        }
+
+        .usuario-email {
+          color: #0044cc;
+        }
+      }
+    }
+  }
+}

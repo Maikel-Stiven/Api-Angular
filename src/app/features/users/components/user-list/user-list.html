@@ -1,0 +1,26 @@
+<div class="contenedor">
+    <h2>Panel de usuarios</h2>
+
+    <div *ngIf="loading" class="textoCarga">
+        Cargando datos de los usuarios...
+    </div>
+    
+    <table *ngIf="!loading" class="usuariosTabla">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Correo electrónico</th>
+                <th>Empresa</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let user of users">
+                <td>{{user.id}}</td>
+                <td class="nombre-usuario">{{user.name}}</td>
+                <td class="usuario-email">{{user.email}}</td>
+                <td>{{user.company?.name}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
